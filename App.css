@@ -1,0 +1,63 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+/* Reset & page background */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: black;
+}
+
+/* Center form */
+form {
+  width: 300px;
+  margin: 40px ;
+  padding: 70px;
+  background-color: #c40f0f;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border:2px solid white;
+}
+
+/* Inputs */
+input {
+  width: 90%;
+  padding: 12px;
+  margin-bottom: 15px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  color: black;
+  background-color: white;
+}
+input::placeholder {
+  color: #c00e0e;               /* visible placeholder */
+  opacity: 1;                /* important */
+}
+/* Input focus */
+input:focus {
+  border-color: #c4b8b8;
+}
+
+/* Submit button */
+button {
+  display: block;
+  margin-left: 20%;
+  padding: 60px;   /* 👈 small size */
+  background-color: black;
+  color: white;
+  font-size: 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Button hover */
+button:hover {
+  background-color: #222;
+}
